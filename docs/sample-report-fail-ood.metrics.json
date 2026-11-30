@@ -1,0 +1,72 @@
+{
+  "metrics": {
+    "kind_accuracy": 1.0,
+    "field_accuracy": {
+      "demand_type": 0.9166666666666666,
+      "capability": 0.95
+    },
+    "multi_prf": {
+      "industries": {
+        "precision": 0.9883720930232558,
+        "recall": 1.0,
+        "f1": 0.9941520467836257,
+        "tp": 85,
+        "fp": 1,
+        "fn": 0
+      },
+      "markets": {
+        "precision": 0.9863013698630136,
+        "recall": 0.9863013698630136,
+        "f1": 0.9863013698630136,
+        "tp": 72,
+        "fp": 1,
+        "fn": 1
+      },
+      "coop_modes": {
+        "precision": 0.9722222222222222,
+        "recall": 0.9722222222222222,
+        "f1": 0.9722222222222222,
+        "tp": 35,
+        "fp": 1,
+        "fn": 1
+      }
+    },
+    "out_of_dictionary_rate": 0.00390625,
+    "evidence_compliance": 1.0,
+    "empty_field_accuracy": 0.9956709956709957,
+    "primary_accuracy": 0.9333333333333333,
+    "count": 60
+  },
+  "coverage": {
+    "total": 60,
+    "kind_counts": {
+      "demand": 30,
+      "supply": 30
+    },
+    "demand_type_coverage": {
+      "产业链对接": 3,
+      "场地租赁": 3,
+      "市场推广": 3,
+      "技术合作": 3,
+      "投融资对接": 3,
+      "政策申报": 3,
+      "人才招聘": 2,
+      "供应链采购": 2,
+      "合规咨询": 2,
+      "品牌联名": 2,
+      "数字化转型": 2,
+      "海外拓展": 2
+    },
+    "demand_type_coverage_count": 12,
+    "unknown_demand_types": []
+  },
+  "out_of_dictionary": {
+    "rate": 0.00390625,
+    "total": 256,
+    "bad": 1
+  },
+  "exit_code": 1,
+  "exit_reasons": [
+    "out_of_dictionary_rate>0"
+  ]
+}

@@ -1,0 +1,1730 @@
+{
+  "recordings": [
+    {
+      "id": "D001",
+      "response": {
+        "kind": [
+          "demand"
+        ],
+        "demand_type": [
+          "场地租赁"
+        ],
+        "capability": [],
+        "industries": [
+          "智能制造"
+        ],
+        "markets": [
+          "华南"
+        ],
+        "coop_modes": [],
+        "budget": "租期三年，预算大概一年一百多万",
+        "contact": "",
+        "deadline": "",
+        "requirement": "见描述",
+        "evidence": [
+          "我们是一家做智能装备的中型企业",
+          "明年想在南边找一处能放下十来条产线的厂房"
+        ]
+      }
+    },
+    {
+      "id": "D002",
+      "response": {
+        "kind": [
+          "demand"
+        ],
+        "demand_type": [
+          "产业链对接"
+        ],
+        "capability": [],
+        "industries": [
+          "新材料",
+          "智能制造"
+        ],
+        "markets": [
+          "华东"
+        ],
+        "coop_modes": [
+          "长期框架协议"
+        ],
+        "budget": "",
+        "contact": "",
+        "deadline": "",
+        "requirement": "见描述",
+        "evidence": [
+          "园区里做新材料的几家凑在一起",
+          "想对接上下游的精密加工厂"
+        ]
+      }
+    },
+    {
+      "id": "D003",
+      "response": {
+        "kind": [
+          "demand"
+        ],
+        "demand_type": [
+          "市场推广"
+        ],
+        "capability": [],
+        "industries": [
+          "文化创意"
+        ],
+        "markets": [
+          "华东",
+          "华北"
+        ],
+        "coop_modes": [
+          "战略合作"
+        ],
+        "budget": "",
+        "contact": "",
+        "deadline": "",
+        "requirement": "见描述",
+        "evidence": [
+          "有个做文创的牌子",
+          "想跟我们联名出一季限定款"
+        ]
+      }
+    },
+    {
+      "id": "D004",
+      "response": {
+        "kind": [
+          "demand"
+        ],
+        "demand_type": [
+          "投融资对接"
+        ],
+        "capability": [],
+        "industries": [
+          "生物医药"
+        ],
+        "markets": [],
+        "coop_modes": [
+          "股权合作"
+        ],
+        "budget": "计划融资2500万元",
+        "contact": "",
+        "deadline": "",
+        "requirement": "见描述",
+        "evidence": [
+          "我们做生物医药的早期项目",
+          "正在找愿意投A轮的机构"
+        ]
+      }
+    },
+    {
+      "id": "D005",
+      "response": {
+        "kind": [
+          "demand"
+        ],
+        "demand_type": [
+          "政策申报"
+        ],
+        "capability": [],
+        "industries": [
+          "数字经济"
+        ],
+        "markets": [],
+        "coop_modes": [],
+        "budget": "",
+        "contact": "",
+        "deadline": "本季度末前要交",
+        "requirement": "见描述",
+        "evidence": [
+          "听说区里有针对数字经济的专项补贴",
+          "我们想找人帮忙把高新技术企业那套材料也一起报了"
+        ]
+      }
+    },
+    {
+      "id": "D006",
+      "response": {
+        "kind": [
+          "demand"
+        ],
+        "demand_type": [
+          "人才招聘"
+        ],
+        "capability": [],
+        "industries": [
+          "新能源"
+        ],
+        "markets": [
+          "华东"
+        ],
+        "coop_modes": [],
+        "budget": "",
+        "contact": "",
+        "deadline": "",
+        "requirement": "见描述",
+        "evidence": [
+          "做新能源电池的",
+          "缺几个懂电化学的博士"
+        ]
+      }
+    },
+    {
+      "id": "D007",
+      "response": {
+        "kind": [
+          "demand"
+        ],
+        "demand_type": [
+          "供应链采购"
+        ],
+        "capability": [],
+        "industries": [
+          "节能环保"
+        ],
+        "markets": [
+          "华中"
+        ],
+        "coop_modes": [
+          "项目制"
+        ],
+        "budget": "",
+        "contact": "",
+        "deadline": "",
+        "requirement": "见描述",
+        "evidence": [
+          "我们在搞节能环保的工艺改造",
+          "想把高校那边的一项膜分离技术落地"
+        ]
+      }
+    },
+    {
+      "id": "D008",
+      "response": {
+        "kind": [
+          "demand"
+        ],
+        "demand_type": [
+          "市场推广"
+        ],
+        "capability": [],
+        "industries": [
+          "数字经济"
+        ],
+        "markets": [
+          "华东",
+          "华南"
+        ],
+        "coop_modes": [],
+        "budget": "",
+        "contact": "",
+        "deadline": "",
+        "requirement": "见描述",
+        "evidence": [
+          "刚上线的SaaS",
+          "想找渠道帮忙在行业展会上做曝光"
+        ]
+      }
+    },
+    {
+      "id": "D009",
+      "response": {
+        "kind": [
+          "demand"
+        ],
+        "demand_type": [
+          "供应链采购"
+        ],
+        "capability": [],
+        "industries": [
+          "新材料",
+          "智能制造"
+        ],
+        "markets": [
+          "华东"
+        ],
+        "coop_modes": [
+          "长期框架协议"
+        ],
+        "budget": "",
+        "contact": "",
+        "deadline": "",
+        "requirement": "见描述",
+        "evidence": [
+          "做精密五金的",
+          "长期缺稳定的特种钢材供货"
+        ]
+      }
+    },
+    {
+      "id": "D010",
+      "response": {
+        "kind": [
+          "demand"
+        ],
+        "demand_type": [
+          "合规咨询"
+        ],
+        "capability": [],
+        "industries": [
+          "数字经济"
+        ],
+        "markets": [
+          "海外市场"
+        ],
+        "coop_modes": [],
+        "budget": "预算面议，可谈",
+        "contact": "",
+        "deadline": "",
+        "requirement": "见描述",
+        "evidence": [
+          "跨境业务这块儿不太懂",
+          "想请人梳理一下数据出境的合规要求"
+        ]
+      }
+    },
+    {
+      "id": "D011",
+      "response": {
+        "kind": [
+          "demand"
+        ],
+        "demand_type": [
+          "海外拓展"
+        ],
+        "capability": [],
+        "industries": [
+          "现代农业"
+        ],
+        "markets": [
+          "海外市场"
+        ],
+        "coop_modes": [
+          "代理分销"
+        ],
+        "budget": "",
+        "contact": "",
+        "deadline": "",
+        "requirement": "见描述",
+        "evidence": [
+          "做了几年现代农业的设备和种植方案",
+          "想往东南亚铺渠道"
+        ]
+      }
+    },
+    {
+      "id": "D012",
+      "response": {
+        "kind": [
+          "demand"
+        ],
+        "demand_type": [
+          "数字化转型"
+        ],
+        "capability": [],
+        "industries": [
+          "现代物流",
+          "数字经济"
+        ],
+        "markets": [
+          "华东",
+          "西部"
+        ],
+        "coop_modes": [
+          "项目制"
+        ],
+        "budget": "",
+        "contact": "",
+        "deadline": "",
+        "requirement": "见描述",
+        "evidence": [
+          "传统物流公司",
+          "想上一套仓储管理系统"
+        ]
+      }
+    },
+    {
+      "id": "D013",
+      "response": {
+        "kind": [
+          "demand"
+        ],
+        "demand_type": [
+          "场地租赁"
+        ],
+        "capability": [],
+        "industries": [
+          "数字经济"
+        ],
+        "markets": [
+          "华北"
+        ],
+        "coop_modes": [],
+        "budget": "",
+        "contact": "",
+        "deadline": "",
+        "requirement": "见描述",
+        "evidence": [
+          "朋友介绍来的",
+          "想短租一个两百平左右的共享办公"
+        ]
+      }
+    },
+    {
+      "id": "D014",
+      "response": {
+        "kind": [
+          "demand"
+        ],
+        "demand_type": [
+          "产业链对接"
+        ],
+        "capability": [],
+        "industries": [
+          "新能源",
+          "节能环保"
+        ],
+        "markets": [
+          "华东"
+        ],
+        "coop_modes": [
+          "战略合作"
+        ],
+        "budget": "",
+        "contact": "",
+        "deadline": "",
+        "requirement": "见描述",
+        "evidence": [
+          "我们做新能源整车的",
+          "想找本地的电池回收企业合作"
+        ]
+      }
+    },
+    {
+      "id": "D015",
+      "response": {
+        "kind": [
+          "demand"
+        ],
+        "demand_type": [
+          "技术合作"
+        ],
+        "capability": [],
+        "industries": [
+          "智能制造"
+        ],
+        "markets": [],
+        "coop_modes": [],
+        "budget": "",
+        "contact": "",
+        "deadline": "年底前",
+        "requirement": "见描述",
+        "evidence": [
+          "想申报专精特新小巨人",
+          "材料这块儿没经验"
+        ]
+      }
+    },
+    {
+      "id": "D016",
+      "response": {
+        "kind": [
+          "demand"
+        ],
+        "demand_type": [
+          "投融资对接"
+        ],
+        "capability": [],
+        "industries": [
+          "文化创意"
+        ],
+        "markets": [
+          "华南"
+        ],
+        "coop_modes": [
+          "股权合作"
+        ],
+        "budget": "拟融资500万元",
+        "contact": "",
+        "deadline": "",
+        "requirement": "见描述",
+        "evidence": [
+          "手上有个文化创意的IP项目",
+          "想找天使投资"
+        ]
+      }
+    },
+    {
+      "id": "D017",
+      "response": {
+        "kind": [
+          "demand"
+        ],
+        "demand_type": [
+          "市场推广"
+        ],
+        "capability": [],
+        "industries": [
+          "文化创意",
+          "数字经济"
+        ],
+        "markets": [
+          "华中"
+        ],
+        "coop_modes": [],
+        "budget": "",
+        "contact": "",
+        "deadline": "",
+        "requirement": "见描述",
+        "evidence": [
+          "新开的康养社区",
+          "想找本地生活类渠道做地推和口碑"
+        ]
+      }
+    },
+    {
+      "id": "D018",
+      "response": {
+        "kind": [
+          "demand"
+        ],
+        "demand_type": [
+          "技术合作"
+        ],
+        "capability": [],
+        "industries": [
+          "生物医药",
+          "人工智能"
+        ],
+        "markets": [
+          "华东",
+          "华北"
+        ],
+        "coop_modes": [
+          "项目制"
+        ],
+        "budget": "",
+        "contact": "",
+        "deadline": "",
+        "requirement": "见描述",
+        "evidence": [
+          "医疗影像这块想跟AI公司合作做辅助诊断的算法",
+          "联合申报课题"
+        ]
+      }
+    },
+    {
+      "id": "D019",
+      "response": {
+        "kind": [
+          "demand"
+        ],
+        "demand_type": [
+          "人才招聘"
+        ],
+        "capability": [],
+        "industries": [
+          "人工智能"
+        ],
+        "markets": [
+          "华东"
+        ],
+        "coop_modes": [],
+        "budget": "",
+        "contact": "",
+        "deadline": "",
+        "requirement": "见描述",
+        "evidence": [
+          "人工智能团队扩招",
+          "需要几个算法工程师和数据标注负责人"
+        ]
+      }
+    },
+    {
+      "id": "D020",
+      "response": {
+        "kind": [
+          "demand"
+        ],
+        "demand_type": [
+          "品牌联名"
+        ],
+        "capability": [],
+        "industries": [
+          "节能环保",
+          "新材料"
+        ],
+        "markets": [
+          "华南"
+        ],
+        "coop_modes": [],
+        "budget": "",
+        "contact": "",
+        "deadline": "",
+        "requirement": "见描述",
+        "evidence": [
+          "做节能环保建材的",
+          "想跟家居品牌做个环保主题的联名"
+        ]
+      }
+    },
+    {
+      "id": "D021",
+      "response": {
+        "kind": [
+          "demand"
+        ],
+        "demand_type": [
+          "供应链采购"
+        ],
+        "capability": [],
+        "industries": [
+          "现代物流",
+          "智能制造"
+        ],
+        "markets": [
+          "华东",
+          "华南"
+        ],
+        "coop_modes": [
+          "长期框架协议"
+        ],
+        "budget": "",
+        "contact": "",
+        "deadline": "",
+        "requirement": "见描述",
+        "evidence": [
+          "现代物流企业",
+          "需要长期采购一批智能分拣设备"
+        ]
+      }
+    },
+    {
+      "id": "D022",
+      "response": {
+        "kind": [
+          "demand"
+        ],
+        "demand_type": [
+          "政策申报"
+        ],
+        "capability": [],
+        "industries": [
+          "现代农业"
+        ],
+        "markets": [
+          "西部"
+        ],
+        "coop_modes": [],
+        "budget": "",
+        "contact": "",
+        "deadline": "",
+        "requirement": "见描述",
+        "evidence": [
+          "现代农业项目涉及用地和环保",
+          "想找专业机构做合规体检"
+        ]
+      }
+    },
+    {
+      "id": "D023",
+      "response": {
+        "kind": [
+          "demand"
+        ],
+        "demand_type": [
+          "海外拓展"
+        ],
+        "capability": [],
+        "industries": [
+          "文化创意",
+          "数字经济"
+        ],
+        "markets": [
+          "海外市场"
+        ],
+        "coop_modes": [
+          "代理分销"
+        ],
+        "budget": "",
+        "contact": "",
+        "deadline": "",
+        "requirement": "见描述",
+        "evidence": [
+          "数字内容公司",
+          "想把短剧和动漫往中东和东南亚市场推"
+        ]
+      }
+    },
+    {
+      "id": "D024",
+      "response": {
+        "kind": [
+          "demand"
+        ],
+        "demand_type": [
+          "数字化转型"
+        ],
+        "capability": [],
+        "industries": [
+          "智能制造",
+          "数字经济"
+        ],
+        "markets": [
+          "华东"
+        ],
+        "coop_modes": [
+          "项目制"
+        ],
+        "budget": "",
+        "contact": "",
+        "deadline": "",
+        "requirement": "见描述",
+        "evidence": [
+          "做服装供应链的",
+          "想搭一套柔性生产和数据的系统"
+        ]
+      }
+    },
+    {
+      "id": "D025",
+      "response": {
+        "kind": [
+          "demand"
+        ],
+        "demand_type": [
+          "产业链对接"
+        ],
+        "capability": [],
+        "industries": [
+          "生物医药"
+        ],
+        "markets": [
+          "华东",
+          "华中"
+        ],
+        "coop_modes": [
+          "长期框架协议"
+        ],
+        "budget": "",
+        "contact": "",
+        "deadline": "",
+        "requirement": "见描述",
+        "evidence": [
+          "生物医药园区里想撮合CRO和本地药企",
+          "形成一条完整的研发服务链"
+        ]
+      }
+    },
+    {
+      "id": "D026",
+      "response": {
+        "kind": [
+          "demand"
+        ],
+        "demand_type": [
+          "场地租赁"
+        ],
+        "capability": [],
+        "industries": [
+          "文化创意"
+        ],
+        "markets": [
+          "华北"
+        ],
+        "coop_modes": [],
+        "budget": "",
+        "contact": "接洽人对接会务部",
+        "deadline": "",
+        "requirement": "见描述",
+        "evidence": [
+          "想找一个能办百人活动、带会务服务的场地",
+          "按天租就行"
+        ]
+      }
+    },
+    {
+      "id": "D027",
+      "response": {
+        "kind": [
+          "demand"
+        ],
+        "demand_type": [
+          "投融资对接"
+        ],
+        "capability": [],
+        "industries": [
+          "新能源"
+        ],
+        "markets": [
+          "华东",
+          "华南"
+        ],
+        "coop_modes": [
+          "股权合作"
+        ],
+        "budget": "本轮目标1.2亿元",
+        "contact": "",
+        "deadline": "",
+        "requirement": "见描述",
+        "evidence": [
+          "新能源储能项目准备Pre-IPO轮",
+          "希望引进产业资本"
+        ]
+      }
+    },
+    {
+      "id": "D028",
+      "response": {
+        "kind": [
+          "demand"
+        ],
+        "demand_type": [
+          "市场推广"
+        ],
+        "capability": [],
+        "industries": [
+          "节能环保"
+        ],
+        "markets": [
+          "华北"
+        ],
+        "coop_modes": [],
+        "budget": "",
+        "contact": "",
+        "deadline": "",
+        "requirement": "见描述",
+        "evidence": [
+          "做节能环保设备的",
+          "想在行业媒体和展会上做品牌露出"
+        ]
+      }
+    },
+    {
+      "id": "D029",
+      "response": {
+        "kind": [
+          "demand"
+        ],
+        "demand_type": [
+          "技术合作"
+        ],
+        "capability": [],
+        "industries": [
+          "人工智能",
+          "智能制造"
+        ],
+        "markets": [
+          "华东"
+        ],
+        "coop_modes": [
+          "项目制",
+          "战略合作"
+        ],
+        "budget": "",
+        "contact": "",
+        "deadline": "",
+        "requirement": "见描述",
+        "evidence": [
+          "想跟高校在人工智能大模型方面做联合实验室",
+          "聚焦智能制造场景"
+        ]
+      }
+    },
+    {
+      "id": "D030",
+      "response": {
+        "kind": [
+          "demand"
+        ],
+        "demand_type": [
+          "政策申报"
+        ],
+        "capability": [],
+        "industries": [
+          "数字经济"
+        ],
+        "markets": [
+          "华南"
+        ],
+        "coop_modes": [],
+        "budget": "",
+        "contact": "",
+        "deadline": "申报窗口下月开",
+        "requirement": "见描述",
+        "evidence": [
+          "想申报一笔数字经济方向的技改补贴",
+          "需要代写申报书并做材料整理"
+        ]
+      }
+    },
+    {
+      "id": "S001",
+      "response": {
+        "kind": [
+          "supply"
+        ],
+        "demand_type": [],
+        "capability": [
+          "空间供给"
+        ],
+        "industries": [
+          "智能制造"
+        ],
+        "markets": [
+          "华南"
+        ],
+        "coop_modes": [
+          "长期框架协议"
+        ],
+        "budget": "",
+        "contact": "",
+        "deadline": "",
+        "requirement": "见描述",
+        "evidence": [
+          "我们在华南有产业园",
+          "可整层出租给智能制造企业"
+        ]
+      }
+    },
+    {
+      "id": "S002",
+      "response": {
+        "kind": [
+          "supply"
+        ],
+        "demand_type": [],
+        "capability": [
+          "投融资"
+        ],
+        "industries": [
+          "新能源"
+        ],
+        "markets": [
+          "华东",
+          "华南"
+        ],
+        "coop_modes": [
+          "股权合作"
+        ],
+        "budget": "",
+        "contact": "",
+        "deadline": "",
+        "requirement": "见描述",
+        "evidence": [
+          "我们是一家专注新能源赛道的产业基金",
+          "可对早期项目做股权投资"
+        ]
+      }
+    },
+    {
+      "id": "S003",
+      "response": {
+        "kind": [
+          "supply"
+        ],
+        "demand_type": [],
+        "capability": [
+          "政策申报"
+        ],
+        "industries": [
+          "智能制造",
+          "数字经济"
+        ],
+        "markets": [
+          "华东"
+        ],
+        "coop_modes": [],
+        "budget": "",
+        "contact": "",
+        "deadline": "",
+        "requirement": "见描述",
+        "evidence": [
+          "我们团队专做专精特新和高企申报",
+          "帮企业拿补贴"
+        ]
+      }
+    },
+    {
+      "id": "S004",
+      "response": {
+        "kind": [
+          "supply"
+        ],
+        "demand_type": [],
+        "capability": [
+          "技术合作"
+        ],
+        "industries": [
+          "数字经济"
+        ],
+        "markets": [
+          "华东",
+          "华北"
+        ],
+        "coop_modes": [],
+        "budget": "",
+        "contact": "",
+        "deadline": "",
+        "requirement": "见描述",
+        "evidence": [
+          "我们做B端整合营销",
+          "能给科技企业做展会、媒体和线上投放"
+        ]
+      }
+    },
+    {
+      "id": "S005",
+      "response": {
+        "kind": [
+          "supply"
+        ],
+        "demand_type": [],
+        "capability": [
+          "技术合作"
+        ],
+        "industries": [
+          "智能制造",
+          "人工智能"
+        ],
+        "markets": [
+          "华东"
+        ],
+        "coop_modes": [
+          "项目制"
+        ],
+        "budget": "",
+        "contact": "",
+        "deadline": "",
+        "requirement": "见描述",
+        "evidence": [
+          "我们有成熟的机器视觉算法",
+          "可跟制造企业联合开发质检方案"
+        ]
+      }
+    },
+    {
+      "id": "S006",
+      "response": {
+        "kind": [
+          "supply"
+        ],
+        "demand_type": [],
+        "capability": [
+          "供应链"
+        ],
+        "industries": [
+          "新材料"
+        ],
+        "markets": [
+          "华东",
+          "华南"
+        ],
+        "coop_modes": [
+          "长期框架协议"
+        ],
+        "budget": "",
+        "contact": "",
+        "deadline": "",
+        "requirement": "见描述",
+        "evidence": [
+          "我们是有色金属供应链服务商",
+          "可提供稳定的特种材料长协供货"
+        ]
+      }
+    },
+    {
+      "id": "S007",
+      "response": {
+        "kind": [
+          "supply"
+        ],
+        "demand_type": [],
+        "capability": [
+          "人才供给"
+        ],
+        "industries": [
+          "生物医药"
+        ],
+        "markets": [
+          "华东"
+        ],
+        "coop_modes": [],
+        "budget": "",
+        "contact": "",
+        "deadline": "",
+        "requirement": "见描述",
+        "evidence": [
+          "我们做生物医药高端人才猎头",
+          "能交付研发和管理岗"
+        ]
+      }
+    },
+    {
+      "id": "S008",
+      "response": {
+        "kind": [
+          "supply"
+        ],
+        "demand_type": [],
+        "capability": [
+          "品牌联名"
+        ],
+        "industries": [
+          "文化创意",
+          "现代物流"
+        ],
+        "markets": [
+          "华东",
+          "华南"
+        ],
+        "coop_modes": [
+          "战略合作"
+        ],
+        "budget": "",
+        "contact": "",
+        "deadline": "",
+        "requirement": "见描述",
+        "evidence": [
+          "我们是文创IP运营方",
+          "想找实体品牌做联名共创"
+        ]
+      }
+    },
+    {
+      "id": "S009",
+      "response": {
+        "kind": [
+          "supply"
+        ],
+        "demand_type": [],
+        "capability": [
+          "合规咨询"
+        ],
+        "industries": [
+          "数字经济"
+        ],
+        "markets": [
+          "海外市场"
+        ],
+        "coop_modes": [],
+        "budget": "",
+        "contact": "",
+        "deadline": "",
+        "requirement": "见描述",
+        "evidence": [
+          "我们律所专做数据合规和跨境",
+          "能提供常年合规顾问"
+        ]
+      }
+    },
+    {
+      "id": "S010",
+      "response": {
+        "kind": [
+          "supply"
+        ],
+        "demand_type": [],
+        "capability": [
+          "海外拓展"
+        ],
+        "industries": [
+          "现代农业",
+          "现代物流"
+        ],
+        "markets": [
+          "海外市场"
+        ],
+        "coop_modes": [
+          "代理分销"
+        ],
+        "budget": "",
+        "contact": "",
+        "deadline": "",
+        "requirement": "见描述",
+        "evidence": [
+          "我们在东南亚有本地渠道网络",
+          "能帮企业做落地和分销"
+        ]
+      }
+    },
+    {
+      "id": "S011",
+      "response": {
+        "kind": [
+          "supply"
+        ],
+        "demand_type": [],
+        "capability": [
+          "供应链"
+        ],
+        "industries": [
+          "智能制造",
+          "数字经济"
+        ],
+        "markets": [
+          "华东",
+          "华中"
+        ],
+        "coop_modes": [
+          "项目制"
+        ],
+        "budget": "",
+        "contact": "",
+        "deadline": "",
+        "requirement": "见描述",
+        "evidence": [
+          "我们提供工业互联网和MES系统实施",
+          "帮工厂做数字化改造"
+        ]
+      }
+    },
+    {
+      "id": "S012",
+      "response": {
+        "kind": [
+          "supply"
+        ],
+        "demand_type": [],
+        "capability": [
+          "空间供给"
+        ],
+        "industries": [
+          "数字经济",
+          "文化创意"
+        ],
+        "markets": [
+          "华北"
+        ],
+        "coop_modes": [],
+        "budget": "",
+        "contact": "",
+        "deadline": "",
+        "requirement": "见描述",
+        "evidence": [
+          "华北有共享办公和多规格会议室",
+          "可按天租给活动方"
+        ]
+      }
+    },
+    {
+      "id": "S013",
+      "response": {
+        "kind": [
+          "supply"
+        ],
+        "demand_type": [],
+        "capability": [
+          "投融资"
+        ],
+        "industries": [
+          "新能源"
+        ],
+        "markets": [
+          "华东"
+        ],
+        "coop_modes": [
+          "股权合作"
+        ],
+        "budget": "",
+        "contact": "",
+        "deadline": "",
+        "requirement": "见描述",
+        "evidence": [
+          "我们做并购顾问",
+          "能帮成长期企业对接产业资本"
+        ]
+      }
+    },
+    {
+      "id": "S014",
+      "response": {
+        "kind": [
+          "supply"
+        ],
+        "demand_type": [],
+        "capability": [
+          "市场推广"
+        ],
+        "industries": [
+          "文化创意",
+          "现代物流"
+        ],
+        "markets": [
+          "华中"
+        ],
+        "coop_modes": [],
+        "budget": "",
+        "contact": "",
+        "deadline": "",
+        "requirement": "见描述",
+        "evidence": [
+          "我们运营本地生活类渠道",
+          "能做地推、口碑和社群种草"
+        ]
+      }
+    },
+    {
+      "id": "S015",
+      "response": {
+        "kind": [
+          "supply"
+        ],
+        "demand_type": [],
+        "capability": [
+          "技术合作"
+        ],
+        "industries": [
+          "节能环保",
+          "新材料"
+        ],
+        "markets": [
+          "华中",
+          "华东"
+        ],
+        "coop_modes": [
+          "项目制"
+        ],
+        "budget": "",
+        "contact": "",
+        "deadline": "",
+        "requirement": "见描述",
+        "evidence": [
+          "我们高校团队在膜分离方向有专利",
+          "可与企业联合转化"
+        ]
+      }
+    },
+    {
+      "id": "S016",
+      "response": {
+        "kind": [
+          "supply"
+        ],
+        "demand_type": [],
+        "capability": [
+          "供应链"
+        ],
+        "industries": [
+          "现代物流",
+          "智能制造"
+        ],
+        "markets": [
+          "华东",
+          "华南"
+        ],
+        "coop_modes": [
+          "长期框架协议"
+        ],
+        "budget": "",
+        "contact": "",
+        "deadline": "",
+        "requirement": "见描述",
+        "evidence": [
+          "我们是智能仓储设备的集成供应商",
+          "可做整线交付和运维"
+        ]
+      }
+    },
+    {
+      "id": "S017",
+      "response": {
+        "kind": [
+          "supply"
+        ],
+        "demand_type": [],
+        "capability": [
+          "人才供给"
+        ],
+        "industries": [
+          "人工智能"
+        ],
+        "markets": [
+          "华东"
+        ],
+        "coop_modes": [],
+        "budget": "",
+        "contact": "",
+        "deadline": "",
+        "requirement": "见描述",
+        "evidence": [
+          "我们有人工智能方向的算法人才库",
+          "可快速推荐候选人"
+        ]
+      }
+    },
+    {
+      "id": "S018",
+      "response": {
+        "kind": [
+          "supply"
+        ],
+        "demand_type": [],
+        "capability": [
+          "品牌联名"
+        ],
+        "industries": [
+          "新材料",
+          "节能环保"
+        ],
+        "markets": [
+          "华南"
+        ],
+        "coop_modes": [
+          "战略合作"
+        ],
+        "budget": "",
+        "contact": "",
+        "deadline": "",
+        "requirement": "见描述",
+        "evidence": [
+          "我们做高端家居品牌",
+          "想找环保材料方做联名产品线"
+        ]
+      }
+    },
+    {
+      "id": "S019",
+      "response": {
+        "kind": [
+          "supply"
+        ],
+        "demand_type": [],
+        "capability": [
+          "合规咨询"
+        ],
+        "industries": [
+          "现代农业"
+        ],
+        "markets": [
+          "西部"
+        ],
+        "coop_modes": [],
+        "budget": "",
+        "contact": "",
+        "deadline": "",
+        "requirement": "见描述",
+        "evidence": [
+          "我们提供现代农业项目的环保和用地合规体检"
+        ]
+      }
+    },
+    {
+      "id": "S020",
+      "response": {
+        "kind": [
+          "supply"
+        ],
+        "demand_type": [],
+        "capability": [
+          "市场推广"
+        ],
+        "industries": [
+          "文化创意",
+          "数字经济"
+        ],
+        "markets": [
+          "海外市场"
+        ],
+        "coop_modes": [
+          "代理分销"
+        ],
+        "budget": "",
+        "contact": "",
+        "deadline": "",
+        "requirement": "见描述",
+        "evidence": [
+          "我们有中东本地发行资源",
+          "能帮内容方做海外发行"
+        ]
+      }
+    },
+    {
+      "id": "S021",
+      "response": {
+        "kind": [
+          "supply"
+        ],
+        "demand_type": [],
+        "capability": [
+          "数字化转型"
+        ],
+        "industries": [
+          "智能制造",
+          "数字经济"
+        ],
+        "markets": [
+          "华东"
+        ],
+        "coop_modes": [
+          "项目制"
+        ],
+        "budget": "",
+        "contact": "",
+        "deadline": "",
+        "requirement": "见描述",
+        "evidence": [
+          "我们做服装柔性供应链系统",
+          "帮品牌打通设计到生产的数据"
+        ]
+      }
+    },
+    {
+      "id": "S022",
+      "response": {
+        "kind": [
+          "supply"
+        ],
+        "demand_type": [],
+        "capability": [
+          "空间供给"
+        ],
+        "industries": [
+          "生物医药"
+        ],
+        "markets": [
+          "华中"
+        ],
+        "coop_modes": [
+          "长期框架协议"
+        ],
+        "budget": "",
+        "contact": "招商热线联系园区",
+        "deadline": "",
+        "requirement": "见描述",
+        "evidence": [
+          "华中有标准厂房可租",
+          "适合生物医药中试"
+        ]
+      }
+    },
+    {
+      "id": "S023",
+      "response": {
+        "kind": [
+          "supply"
+        ],
+        "demand_type": [],
+        "capability": [
+          "技术合作"
+        ],
+        "industries": [
+          "生物医药"
+        ],
+        "markets": [
+          "华东",
+          "华中"
+        ],
+        "coop_modes": [
+          "长期框架协议",
+          "项目制"
+        ],
+        "budget": "",
+        "contact": "",
+        "deadline": "",
+        "requirement": "见描述",
+        "evidence": [
+          "我们有生物医药CRO能力",
+          "可与药企联合开展研发服务"
+        ]
+      }
+    },
+    {
+      "id": "S024",
+      "response": {
+        "kind": [
+          "supply"
+        ],
+        "demand_type": [],
+        "capability": [
+          "品牌联名"
+        ],
+        "industries": [
+          "文化创意"
+        ],
+        "markets": [
+          "华南"
+        ],
+        "coop_modes": [
+          "战略合作"
+        ],
+        "budget": "",
+        "contact": "",
+        "deadline": "",
+        "requirement": "见描述",
+        "evidence": [
+          "我们做文旅IP",
+          "想找消费品牌一起做联名快闪"
+        ]
+      }
+    },
+    {
+      "id": "S025",
+      "response": {
+        "kind": [
+          "supply"
+        ],
+        "demand_type": [],
+        "capability": [
+          "市场推广"
+        ],
+        "industries": [
+          "节能环保",
+          "数字经济"
+        ],
+        "markets": [
+          "华北"
+        ],
+        "coop_modes": [],
+        "budget": "",
+        "contact": "",
+        "deadline": "",
+        "requirement": "见描述",
+        "evidence": [
+          "我们做整合营销",
+          "擅长科技企业的品牌露出和展会执行"
+        ]
+      }
+    },
+    {
+      "id": "S026",
+      "response": {
+        "kind": [
+          "supply"
+        ],
+        "demand_type": [],
+        "capability": [
+          "供应链"
+        ],
+        "industries": [
+          "新材料",
+          "智能制造"
+        ],
+        "markets": [
+          "华东"
+        ],
+        "coop_modes": [
+          "长期框架协议"
+        ],
+        "budget": "",
+        "contact": "",
+        "deadline": "",
+        "requirement": "见描述",
+        "evidence": [
+          "我们是特种钢材料长协供应商",
+          "可保障年框稳定供货"
+        ]
+      }
+    },
+    {
+      "id": "S027",
+      "response": {
+        "kind": [
+          "supply"
+        ],
+        "demand_type": [],
+        "capability": [
+          "投融资"
+        ],
+        "industries": [
+          "新能源"
+        ],
+        "markets": [
+          "华东",
+          "华南"
+        ],
+        "coop_modes": [
+          "股权合作"
+        ],
+        "budget": "",
+        "contact": "",
+        "deadline": "",
+        "requirement": "见描述",
+        "evidence": [
+          "我们产业资本关注储能和新能源",
+          "可做Pre-IPO轮投资"
+        ]
+      }
+    },
+    {
+      "id": "S028",
+      "response": {
+        "kind": [
+          "supply"
+        ],
+        "demand_type": [],
+        "capability": [
+          "政策申报"
+        ],
+        "industries": [
+          "数字经济",
+          "智能制造"
+        ],
+        "markets": [
+          "华南"
+        ],
+        "coop_modes": [],
+        "budget": "",
+        "contact": "",
+        "deadline": "",
+        "requirement": "见描述",
+        "evidence": [
+          "我们做技改和数字经济专项申报代理",
+          "材料整理到提交一条龙"
+        ]
+      }
+    },
+    {
+      "id": "S029",
+      "response": {
+        "kind": [
+          "supply"
+        ],
+        "demand_type": [],
+        "capability": [
+          "人才供给"
+        ],
+        "industries": [
+          "新能源"
+        ],
+        "markets": [
+          "华东"
+        ],
+        "coop_modes": [],
+        "budget": "",
+        "contact": "",
+        "deadline": "",
+        "requirement": "见描述",
+        "evidence": [
+          "我们新能源电池方向有现成的博士团队",
+          "可整建制输送"
+        ]
+      }
+    },
+    {
+      "id": "S030",
+      "response": {
+        "kind": [
+          "supply"
+        ],
+        "demand_type": [],
+        "capability": [
+          "合规咨询"
+        ],
+        "industries": [
+          "数字经济"
+        ],
+        "markets": [
+          "海外市场"
+        ],
+        "coop_modes": [],
+        "budget": "",
+        "contact": "",
+        "deadline": "",
+        "requirement": "见描述",
+        "evidence": [
+          "我们律所擅长跨境数据合规",
+          "可提供出境评估服务"
+        ]
+      }
+    }
+  ],
+  "note": "由参考抽取桩录制，全部虚构"
+}
